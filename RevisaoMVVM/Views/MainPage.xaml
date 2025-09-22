@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RevisaoMVVM.MainPage"
+             Title="">
+
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center" Spacing="10" Padding="10">
+
+
+
+            <Label Text="Tela de Login" HorizontalOptions="Center" FontSize="30" Margin="0,0,0,100"/>
+
+            <Label Text="Usuário" FontSize="20" HorizontalOptions="Center"/>
+
+            <Entry x:Name="txtUsuario" HorizontalOptions="Center" Placeholder="Digite o seu e-mail" WidthRequest="400" Text="{Binding Usuario, Mode=TwoWay}"/>
+
+            <Label Text="Senha" FontSize="20" HorizontalOptions="Center" Margin="0,30,0,0"/> 
+
+            <Entry x:Name="txtSenha" HorizontalOptions="Center" Placeholder="Digite sua senha" WidthRequest="400" Text="{Binding Senha, Mode=TwoWay}"/>
+
+            <Button Text="Entrar" HorizontalOptions="Center" Margin="0,30,0,0" WidthRequest="100" CornerRadius="20" BackgroundColor="Aqua" TextColor="Black" Command="{Binding EntrarCommand}"/>
+
+            <Label FontSize="14" HorizontalOptions="Center" Text="{Binding Mensagem}" TextColor="{Binding MensagemCor}"/>
+            
+            
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
